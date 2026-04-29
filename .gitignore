@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Local dev artifacts
+submission.zip
+output/
+predictions.csv
+*.log
+
+# Image data (don't commit gigs of jpgs)
+images/
+autohdr_sample_*/
+*.jpg
+*.jpeg
+*.png

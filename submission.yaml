@@ -9,6 +9,6 @@
 #   cpu-large  — 8 vCPU, 16 GB RAM, 30 min timeout
 #   cpu-xlarge — 16 vCPU, 32 GB RAM, 45 min timeout
 
-docker_image: your-dockerhub-username/your-solution:v1
+docker_image: rohanwadhwa/autohdr-solution:v3
 machine_type: cpu-xlarge
-email: your-registered-email@example.com
+email: rwadhwa@andrew.cmu.edu
